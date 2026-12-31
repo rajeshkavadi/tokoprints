@@ -4,7 +4,7 @@ This branch holds only the new files, at the paths the Lovable project uses. It 
 copy of the store: the rest of the code lives in Lovable (base commit `9e174f3`).
 
 ## Before applying
-1. A working database: finish the move in `move/README.md` first, or wake Lovable Cloud (paused for lack of credits on 30 Dec 2026).
+1. Lovable Cloud database awake (More > Database > Wake up). Moving to your own Supabase can happen later; see `move/README.md`.
 2. Meshy account on a plan with API access, and an API key. Without the key the STL tab works
    and the photo tab says it is unavailable.
 

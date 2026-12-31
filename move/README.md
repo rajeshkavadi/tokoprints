@@ -24,7 +24,8 @@ Do not start again in a new Lovable project instead: on the Free plan `tokoprint
 - [ ] Lovable > More > Database > Wake up. The store is live again from this moment and can take orders.
 - [ ] More > Database > Manage > Settings > Export data. Save the file here as `export.backup`.
 - [ ] More > Storage: download every bucket into `storage/<bucket name>/…`, keeping file and folder names exactly:
-      `product-photos`, `idea-pictures`, `order-chat-photos`, `order-chat-videos`.
+      `product-photos`, `idea-pictures`, `order-chat-photos`, `order-chat-videos`, and `print-files` if custom orders
+      are installed.
 
 ## 3. Load the new database
 ```bash
@@ -69,7 +70,8 @@ If step 6 fails after removal, the store stays offline until it is fixed, but th
 - Free plan: 500 MB database, 1 GB files, 50 MB per file, and a pause after a week without activity.
 - Do not rely on automatic backups on the free plan. Export the database every week with `pg_dump`.
 - Everyone has to sign in again once. Passwords stay the same.
-- Install the custom-order feature (`docs/custom-order-handoff.md`) after the move, not during it.
+- The custom-order feature (`docs/custom-order-handoff.md`) can be installed before or after the move, but not during it.
+  If it is installed first, its table and files move with everything else, and `MESHY_API_KEY` must be entered again.
 
 ## What has been tested
 A complete rehearsal between two simulated Supabase databases: rows, structure and permissions were identical afterwards,

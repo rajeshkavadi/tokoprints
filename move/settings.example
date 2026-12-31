@@ -1,0 +1,6 @@
+# Copy to "settings.env" and fill in. Never share or commit settings.env.
+# Supabase > Connect > Session pooler. Replace [YOUR-PASSWORD] (percent-encode symbols such as @ or #).
+TARGET_DB_URL=postgresql://postgres.xxxx:[YOUR-PASSWORD]@aws-0-region.pooler.supabase.com:5432/postgres
+# Supabase > Project Settings > API keys. The secret (service role) key, used only to upload files.
+SUPABASE_URL=https://xxxx.supabase.co
+SUPABASE_SECRET_KEY=

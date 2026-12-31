@@ -1,0 +1,7 @@
+# Customer data and keys must never reach this public repository.
+*
+!.gitignore
+!move.mjs
+!README.md
+!settings.example
+!google-sign-in.md
